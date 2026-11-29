@@ -25,7 +25,7 @@ This is a high performance dual nema17 extruder for bowden printers. It can keep
 - 1x M3 x 50mm SHCS
 - 8x M3 x 8mm BHCS
 - 8x M3 washers, 6-8mm OD
-- 2x M3 x 26mm SHCS
+- 2x M3 x 25mm SHCS
 - 3x M3 hex nut
 - 1x M3 heat set insert
 - 2x M3 x 24mm pin
